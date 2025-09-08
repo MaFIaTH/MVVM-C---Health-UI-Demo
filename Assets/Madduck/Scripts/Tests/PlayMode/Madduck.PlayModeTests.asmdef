@@ -1,0 +1,29 @@
+{
+    "name": "Madduck.PlayModeTests",
+    "rootNamespace": "",
+    "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Madduck.Core",
+        "Madduck.Input",
+        "R3.Unity",
+        "Unity.Addressables",
+        "Unity.ResourceManager",
+        "UniTask",
+        "Madduck.HealthUI"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll",
+        "R3.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

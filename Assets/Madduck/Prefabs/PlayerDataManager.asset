@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83a50c425d9d42058e5fd3b775c0fc36, type: 3}
+  m_Name: PlayerDataManager
+  m_EditorClassIdentifier: 
+  model1:
+    rid: 8180553621438988376
+  model2:
+    rid: 8180553621438988377
+  references:
+    version: 2
+    RefIds:
+    - rid: 8180553621438988376
+      type: {class: HealthModel, ns: Madduck.Scripts.UIs.Health.Models, asm: Madduck.HealthUI}
+      data:
+        <CurrentHealth>k__BackingField:
+          value: 100
+        <MaxHealth>k__BackingField:
+          value: 100
+    - rid: 8180553621438988377
+      type: {class: HealthModel, ns: Madduck.Scripts.UIs.Health.Models, asm: Madduck.HealthUI}
+      data:
+        <CurrentHealth>k__BackingField:
+          value: 1000
+        <MaxHealth>k__BackingField:
+          value: 1000

@@ -1,0 +1,16 @@
+{
+    "name": "Madduck.Storage",
+    "rootNamespace": "",
+    "references": [
+        "GUID:ced5d8011c96f7e408a1ae1a0dec0b95"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
